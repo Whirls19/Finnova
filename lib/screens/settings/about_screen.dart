@@ -468,10 +468,10 @@ class AboutScreen extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 16),
-          _buildLinkItem('Website', 'www.finnova.com', Icons.language, () => _launchWebsite()),
-          _buildLinkItem('Email', 'contact@finnova.com', Icons.email, () => _launchEmail()),
-          _buildLinkItem('Twitter', '@FinnovaApp', Icons.flutter_dash, () => _launchTwitter()),
-          _buildLinkItem('LinkedIn', 'Finnova Financial', Icons.business, () => _launchLinkedIn()),
+          _buildLinkItem('Website', 'www.finnova.com', Icons.language, () => _launchWebsite(context)),
+          _buildLinkItem('Email', 'contact@finnova.com', Icons.email, () => _launchEmail(context)),
+          _buildLinkItem('Twitter', '@FinnovaApp', Icons.flutter_dash, () => _launchTwitter(context)),
+          _buildLinkItem('LinkedIn', 'Finnova Financial', Icons.business, () => _launchLinkedIn(context)),
         ],
       ),
     );
@@ -539,9 +539,9 @@ class AboutScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 16),
-          _buildLegalItem('Privacy Policy', () => _showPrivacyPolicy()),
-          _buildLegalItem('Terms of Service', () => _showTermsOfService()),
-          _buildLegalItem('Disclaimer', () => _showDisclaimer()),
+          _buildLegalItem('Privacy Policy', () => _showPrivacyPolicy(context)),
+          _buildLegalItem('Terms of Service', () => _showTermsOfService(context)),
+          _buildLegalItem('Disclaimer', () => _showDisclaimer(context)),
         ],
       ),
     );
@@ -745,7 +745,7 @@ class AboutScreen extends StatelessWidget {
     );
   }
 
-  void _launchWebsite() {
+  void _launchWebsite(BuildContext context) {
     ScaffoldMessenger.of(context).showSnackBar(
       const SnackBar(
         content: Text('Website will open in browser'),
@@ -754,7 +754,7 @@ class AboutScreen extends StatelessWidget {
     );
   }
 
-  void _launchEmail() async {
+  void _launchEmail(BuildContext context) async {
     final Uri emailUri = Uri(
       scheme: 'mailto',
       path: 'contact@finnova.com',
@@ -773,7 +773,7 @@ class AboutScreen extends StatelessWidget {
     }
   }
 
-  void _launchTwitter() {
+  void _launchTwitter(BuildContext context) {
     ScaffoldMessenger.of(context).showSnackBar(
       const SnackBar(
         content: Text('Twitter will open in browser'),
@@ -782,7 +782,7 @@ class AboutScreen extends StatelessWidget {
     );
   }
 
-  void _launchLinkedIn() {
+  void _launchLinkedIn(BuildContext context) {
     ScaffoldMessenger.of(context).showSnackBar(
       const SnackBar(
         content: Text('LinkedIn will open in browser'),
@@ -791,7 +791,7 @@ class AboutScreen extends StatelessWidget {
     );
   }
 
-  void _showPrivacyPolicy() {
+  void _showPrivacyPolicy(BuildContext context) {
     showDialog(
       context: context,
       builder: (context) => AlertDialog(
@@ -814,7 +814,7 @@ class AboutScreen extends StatelessWidget {
     );
   }
 
-  void _showTermsOfService() {
+  void _showTermsOfService(BuildContext context) {
     showDialog(
       context: context,
       builder: (context) => AlertDialog(
@@ -837,7 +837,7 @@ class AboutScreen extends StatelessWidget {
     );
   }
 
-  void _showDisclaimer() {
+  void _showDisclaimer(BuildContext context) {
     showDialog(
       context: context,
       builder: (context) => AlertDialog(
