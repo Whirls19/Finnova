@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "636439146922",
+    "project_id": "finnova-c8530",
+    "storage_bucket": "finnova-c8530.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:636439146922:android:d54008e6d60218f8d1fbd3",
+        "android_client_info": {
+          "package_name": "com.example.finnova"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfZHBFk8X2ROq8yXPs6iYfKxJ_OygABi0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
